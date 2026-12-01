@@ -59,7 +59,7 @@ Use this as a prompt sheet, not a script. The deck is visual on purpose, so say 
 
 ## MA One and MA Two
 
-- “These models adjust using recent forecast mistakes rather than directly matching a calendar date.”
+- “These models adjust using recent forecast errors rather than directly matching a calendar date.”
 - “Their RMSE values are about 299,000 and 297,000, so a second error term made only a small difference.”
 - “Their forecast variances are low, around 0.05 million squared. That tells us the forecasts are smoother, but smoother did not mean more accurate.”
 
