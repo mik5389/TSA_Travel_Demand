@@ -1,6 +1,8 @@
 # Forecasting Daily U.S. Air Travel Demand
 
-A single-page presentation website for the TSA passenger forecasting project.
+A slide-style presentation website for the TSA passenger forecasting project.
+
+Use Next and Back (or the left/right arrow keys) to present. The longer explanations live in speaker-notes.md so the slides can stay visual and concise.
 
 ## Publish with GitHub Pages
 
