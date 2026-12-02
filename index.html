@@ -25,13 +25,13 @@ slides.push({t:'Repeating Patterns in Data',h:'<section class="slide"><p class="
 const models=[
 ['Random walk','Tomorrow = today.',315612,379679,2.467,.104,.032,'Ŷ<sub>t</sub> = Y<sub>t−1</sub>'],
 ['7-day seasonal-naive','Same weekday last week.',166031,242966,2.466,.104,.032,'Ŷ<sub>t</sub> = Y<sub>t−7</sub>'],
-['MA(1)','Uses the latest forecast error.',236817,299205,2.398,.049,-.011,'Y<sub>t</sub> = μ + e<sub>t</sub> + θ<sub>1</sub>e<sub>t−1</sub>'],
-['MA(2)','Uses the last two forecast errors.',235276,296965,2.394,.047,-.013,'Y<sub>t</sub> = μ + e<sub>t</sub> + θ<sub>1</sub>e<sub>t−1</sub> + θ<sub>2</sub>e<sub>t−2</sub>'],
-['AR(1)','Uses yesterday.',267428,321728,2.412,.032,.010,'Y<sub>t</sub> = μ + φ<sub>1</sub>(Y<sub>t−1</sub> − μ) + e<sub>t</sub>'],
-['AR(7)','Uses the previous week.',148548,207001,2.460,.069,.026,'Y<sub>t</sub> = μ + ∑<sub>i=1</sub><sup>7</sup> φ<sub>i</sub>(Y<sub>t−i</sub> − μ) + e<sub>t</sub>'],
-['ARMA(1,1)','Yesterday plus one error.',252580,293802,2.391,.044,-.013,'Y<sub>t</sub> = μ + φ<sub>1</sub>(Y<sub>t−1</sub> − μ) + e<sub>t</sub> + θ<sub>1</sub>e<sub>t−1</sub>'],
-['ARMA(7,1)','Previous week plus one error.',131507,189506,2.460,.074,.019,'Y<sub>t</sub> = μ + ∑<sub>i=1</sub><sup>7</sup> φ<sub>i</sub>(Y<sub>t−i</sub> − μ) + e<sub>t</sub> + θ<sub>1</sub>e<sub>t−1</sub>'],
-['ARMA(7,2)','Previous week plus two errors.',130916,188883,2.460,.074,.018,'Y<sub>t</sub> = μ + ∑<sub>i=1</sub><sup>7</sup> φ<sub>i</sub>(Y<sub>t−i</sub> − μ) + e<sub>t</sub> + θ<sub>1</sub>e<sub>t−1</sub> + θ<sub>2</sub>e<sub>t−2</sub>'],
+['MA(1)','Uses the latest forecast error.',236817,299205,2.398,.049,-.011,'Y<sub>t</sub> = 2,342,384 + e<sub>t</sub> + 0.7689e<sub>t−1</sub>'],
+['MA(2)','Uses the last two forecast errors.',235276,296965,2.394,.047,-.013,'Y<sub>t</sub> = 2,342,384 + e<sub>t</sub> + 0.7501e<sub>t−1</sub> − 0.0515e<sub>t−2</sub>'],
+['AR(1)','Uses yesterday.',267428,321728,2.412,.032,.010,'Y<sub>t</sub> = 2,342,384 + 0.5531(Y<sub>t−1</sub> − 2,342,384) + e<sub>t</sub>'],
+['AR(7)','Uses the previous week.',148548,207001,2.460,.069,.026,'Y<sub>t</sub> = 2,342,384 + 0.2157(Y<sub>t−1</sub> − 2,342,384) − 0.1450(Y<sub>t−2</sub> − 2,342,384)<br>+ 0.1907(Y<sub>t−3</sub> − 2,342,384) + 0.0572(Y<sub>t−4</sub> − 2,342,384) − 0.0143(Y<sub>t−5</sub> − 2,342,384)<br>+ 0.0500(Y<sub>t−6</sub> − 2,342,384) + 0.6153(Y<sub>t−7</sub> − 2,342,384) + e<sub>t</sub>'],
+['ARMA(1,1)','Yesterday plus one error.',252580,293802,2.391,.044,-.013,'Y<sub>t</sub> = 2,342,384 + 0.9940(Y<sub>t−1</sub> − 2,342,384) + e<sub>t</sub> − 0.8743e<sub>t−1</sub>'],
+['ARMA(7,1)','Previous week plus one error.',131507,189506,2.460,.074,.019,'Y<sub>t</sub> = 2,342,384 − 0.0920(Y<sub>t−1</sub> − 2,342,384) − 0.0235(Y<sub>t−2</sub> − 2,342,384)<br>+ 0.1124(Y<sub>t−3</sub> − 2,342,384) + 0.1649(Y<sub>t−4</sub> − 2,342,384) + 0.0724(Y<sub>t−5</sub> − 2,342,384)<br>− 0.0048(Y<sub>t−6</sub> − 2,342,384) + 0.7117(Y<sub>t−7</sub> − 2,342,384) + e<sub>t</sub> + 0.5757e<sub>t−1</sub>'],
+['ARMA(7,2)','Previous week plus two errors.',130916,188883,2.460,.074,.018,'Y<sub>t</sub> = 2,342,384 − 0.1208(Y<sub>t−1</sub> − 2,342,384) − 0.0427(Y<sub>t−2</sub> − 2,342,384)<br>+ 0.1188(Y<sub>t−3</sub> − 2,342,384) + 0.1750(Y<sub>t−4</sub> − 2,342,384) + 0.0938(Y<sub>t−5</sub> − 2,342,384)<br>+ 0.0009(Y<sub>t−6</sub> − 2,342,384) + 0.7080(Y<sub>t−7</sub> − 2,342,384) + e<sub>t</sub> + 0.6305e<sub>t−1</sub> + 0.0617e<sub>t−2</sub>'],
 ['Annual seasonal-naive','Uses 364 days ago.',90052,144634,2.483,.111,.037,'Ŷ<sub>t</sub> = Y<sub>t−364</sub>']
 ];
 const modelImgs=['random_walk','seasonal_7','ma1','ma2','ar1','ar7','arma11','arma71','arma72','annual_364'];
